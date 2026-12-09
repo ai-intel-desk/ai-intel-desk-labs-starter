@@ -59,3 +59,5 @@ Write down, in two or three lines, what the model answered and whether its accou
 Answer the lesson's own recap questions out loud or in writing, as if to a friend who missed it. One: in one picture, what does a word do before it settles into its meaning in a sentence? Two: why can the model follow an instruction buried in the middle of a long prompt? Three: your chatbot gets a pronoun confidently wrong; in attention's terms, what happened?
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 10, Train Your First Model: A No-Code Walkthrough, because after nine days of ideas, your hands get their first model to train.

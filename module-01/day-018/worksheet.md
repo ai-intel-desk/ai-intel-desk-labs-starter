@@ -43,3 +43,5 @@ This is the lesson's own try it task, done in full.
 Explain this lesson to a friend who missed it, out loud or in writing, using the lesson's own recap questions. Mechanically, where does bias in an AI answer come from? Describe the swap test step by step, and say what it means when the answer moves. State the disclosure test as a single question. And per the Copyright Office: in AI assisted work, what can you own, and what can you not?
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 19, Delegation: What to Hand AI, and What to Keep, because Module 1 closes with the four fluency skills, starting with what to hand over and what to keep.

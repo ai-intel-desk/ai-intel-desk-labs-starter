@@ -27,3 +27,5 @@ This is the lesson's own try it task. Open any chatbot and ask it to finish this
 Explain the engine out loud or in writing, as if to a friend who missed this lesson. Use the lesson's own recap as your guide: a chatbot reads and writes in tokens, it produces every answer with one loop (predict the likely next token, pick one, and repeat), and it can only see what fits in its context window, its limited desk. Add one sentence on why your habits as the human on the other side matter so much.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 4, Why Your AI Agrees With You: Temperature, Flattery, and Long Chats, because the same loop that writes the answers also explains why they change and why they flatter.

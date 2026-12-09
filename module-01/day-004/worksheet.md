@@ -23,3 +23,5 @@ This is the lesson's own try it task, about fifteen minutes. Step one, two to th
 Explain the behaviour layer out loud or in writing, as if to a friend who missed this lesson. Use the lesson's own recap questions: You ask the same question twice and get two different answers; what mechanism explains it? Your AI calls your shaky plan solid; where did that come from? Name the three steering habits, and the mechanism each one answers. Finish with the lesson's attitude line in your own words: treat the model's agreement as weather, pleasant when it is warm, and never evidence about the road you are actually on.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 5, The Big Models Compared: ChatGPT vs Claude vs Gemini vs Grok, because the machine you have been studying comes in four big versions and they are not interchangeable.

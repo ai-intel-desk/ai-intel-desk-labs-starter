@@ -61,3 +61,5 @@ Now do the same three lines for a second, different photo. Write those three lin
 Explain this out loud or in writing, as if to a friend who missed the lesson. Try to match the shape of the lesson's own recap, which takes three sentences: what a network is made of and what each unit does, how layers build simple patterns into complex ones and why depth is powerful, and how the whole system learns during training. End with the lesson's own summary picture if you can: an assembly line that tunes itself.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 9, Attention, Explained With Pictures in Words: How AI Knows What Matters, because layers alone do not explain your chatbot, and attention is the missing mechanism.

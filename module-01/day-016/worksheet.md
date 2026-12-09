@@ -36,3 +36,5 @@ This is the lesson's own try it task, done in full.
 Explain this lesson to a friend who missed it, out loud or in writing, using the lesson's own recap questions. Name the three tells, and state the rule for the moment two of them appear together. Explain, in one sentence, how a family code word defeats a technically perfect voice clone. State the callback rule: which number do you dial, and which numbers do you never dial? And state the paste rule as the single question you ask before pasting.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 17, The Stop List: 7 Jobs You Should Never Hand to AI, because staying safe also means knowing which jobs never get handed over at all.

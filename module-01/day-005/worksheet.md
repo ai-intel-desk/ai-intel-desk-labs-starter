@@ -23,3 +23,5 @@ This is the lesson's own try it task, and it takes about fifteen minutes. Pick o
 Explain the comparison out loud or in writing, as if to a friend who missed this lesson. Use the lesson's own recap as your guide: name the four builders and what each makes, say what stays the same underneath, and state the choosing habit that will outlive every version number. Finish with the lesson's caution in your own words: models change fast, so check the linked company pages before you repeat any name or number from this lesson.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 6, Machine Learning Without the Math Fear, because underneath every one of those models sits the same idea: learning from examples.

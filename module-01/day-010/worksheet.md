@@ -38,13 +38,23 @@ This is the lesson's own try it task. Tonight, train one tiny model of your own.
 1. Open teachablemachine.withgoogle.com and start an Image Project. Create your classes from Exercise 2, plus the background class.
 2. Feed each class at least thirty examples, with varied angles, distance, and lighting. For the background class, show the scene with nothing in it: your desk, your hand moving, the room behind you.
 3. Click Train Model and let the tool train in your browser tab. When the preview panel appears, it will answer with its best guess plus a confidence percentage for each class.
+**You should see:** a preview panel answering with its best guess for what the camera shows it, plus a confidence percentage for each class.
 4. Test it like a skeptic, using your plan from Exercise 3: new examples it has never seen, not the training photos.
 5. Deliberately try to fool it once: a new object, bad light, the object upside down.
 6. When it fails, and it will, add examples of that exact failure, correctly labelled, and train again.
 
 Keep a short note of each mistake and the examples you added to fix it. Your homework is not a perfect model. Your homework is one full loop: train, test, fix. If you want to, look at Export Model afterward: you do not need to export anything to complete this lesson.
 
+**Done looks like:**
+- Your classes are created, including a background class filled with the empty scene.
+- Each class holds at least thirty examples, with varied angles, distance, and lighting.
+- The trained model's preview panel answers with a best guess and a confidence percentage for each class.
+- You tested on new examples the model never saw, and tried once to fool it on purpose.
+- Each failure you found got new, correctly labelled examples and a retrain.
+
 ## Say it back
 Explain this out loud or in writing, as if to a friend who missed the lesson. Use the lesson's own recap, in three parts: where a model's learning comes from and why your examples are the curriculum, what a background class gives the model, and how honest testing works and what the fix for mistakes is. End by saying what supervised learning is now that your hands have done it.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 11, Prompting Like a Pro: The Patterns Behind the Prompt Series, because a trained model is only half the skill; the other half is asking the finished ones well.

@@ -23,3 +23,5 @@ This is the lesson's own try it task, a personal route audit. First step, two to
 Explain the road out loud or in writing, as if to a friend who missed this lesson. Use the lesson's own recap questions: Name the five stages in order, and say what the gate sentence is for the stage you are standing in now. State the two rules of the road, and give one place each where the road applies them. What is the capstone, and why does the road refuse to call you finished without it? Which of the three doubts was yours, and what was the road's answer to it, in your own words?
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 2, What AI Actually Is (and Isn't), because the road starts by pinning down what AI is before asking how it works.

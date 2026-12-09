@@ -37,3 +37,5 @@ This is the lesson's own try it task, done in full.
 Explain this lesson to a friend who missed it, out loud or in writing, using the lesson's own recap questions. Name the seven stops, in any order, without looking. Pick any two stops and state the helping role AI keeps inside each. State the one line test, and apply it to one job from your own week that is not on the list. And answer this: Stop 5, the legal filing, rests on something that actually happened. What was it?
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 18, Use AI Fairly: Bias, Blind Spots, and What Stays Human, because the stop list guards the jobs, and fairness guards the answers you do use.

@@ -56,3 +56,5 @@ Explain discernment out loud or in writing, as if to a friend who missed the les
 Then do the lesson's explain back step: tell your AI the difference between diligence and discernment, in your own words, and ask it to quiz you with one question. Explaining the difference is how you prove you own both.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 23, Make Your AI Stop Burying the Answer, because Module 1 ends with one focus lesson that puts every answer in the shape your brain can use.

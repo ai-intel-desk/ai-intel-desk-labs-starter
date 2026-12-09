@@ -100,6 +100,8 @@ Step 2. Test it on the real question. (About 3 minutes)
 3. Read only the last line.
 4. If those two lines tell you what to do next and where you stand, the shape is working.
 
+**You should see:** the first line is an action you can start, and the last line is one small next step.
+
 - ☐ First line read.
 - ☐ Last line read.
 
@@ -122,3 +124,5 @@ This is step 3 of the try it. About 5 minutes.
 - ☐ Asked what was unclear.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 24, What Is a Connector? Give Your AI Hands (Safely). Module 2 starts there, and your AI gets hands.

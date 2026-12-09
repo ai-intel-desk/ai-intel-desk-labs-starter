@@ -18,9 +18,18 @@ Write your testing plan before you publish, in two lists. List one: the five que
 
 ## Try it: Write the 10 question start, then build around it
 This is the lesson's own try it task, and it starts on paper, not in software. Write down the ten questions people ask you most often, about your work, your shop, your hobby, or your course. Under each one, write your real answer, the short counter version. That single page becomes your bot's first library. Then build the bot around it: create the free Botpress project with a plain name you will recognize later, paste in your job description from Exercise 1, add your page to the Knowledge Base, and click Publish Now. Run your skeptic test from Exercise 3, and fix problems in the instructions or the library, not by arguing with the bot.
+**You should see:** your bot answering your test questions from the library you gave it, and answering the question your library never mentions with your honesty line instead of an invented answer.
 > **Hint:** Twenty minutes of writing first saves an hour of fixing later, and your bot starts life telling the truth. Remember the honest money part: the free plan is 100 conversations a month with no add ons and no automatic charges, and the chat window carries Botpress branding.
+
+**Done looks like:**
+- Your job description is written with all four parts, including the honesty line.
+- Your ten questions and their short counter answers sit on one page.
+- The bot is built in Botpress, with your job description in and your page in the Knowledge Base, and published.
+- Your skeptic test is run: the five most asked questions graded against the truth, plus the one question your library never mentions.
 
 ## Say it back
 Explain what you built to a friend who missed the lesson, in your own words, out loud or in writing. Cover the lesson's recap: what are the three parts of the system, and what does each part do? Why does the honesty line matter so much? And what is the fix when a bot invents an answer: argue with the bot, or fix the instructions and the library?
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 15, Project Day: Rebuild Your Chatbot From Memory, because rebuilding without the lesson open shows you which parts of the build you truly own.

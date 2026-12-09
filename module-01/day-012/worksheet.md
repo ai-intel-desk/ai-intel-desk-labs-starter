@@ -10,6 +10,7 @@ Take a question with moving parts: a decision, a comparison, or a small calculat
 
 ## Exercise 2: Write a shape spec that stops invented facts
 Take a set of notes with tasks in them, your own or a small set you write for practice. Write a shape spec in plain English using the lesson's pattern: answer as a table with exactly three columns, Item, Owner, and Due, one row per task, no introduction, no closing paragraph. Add the missing information rule: if a task has no owner in the notes, write UNASSIGNED, never invent one. Run it and check every row against your notes.
+**You should see:** a table with exactly three columns, Item, Owner, and Due, one row per task, UNASSIGNED wherever the notes name no owner, and no introduction or closing paragraph around it.
 > **Hint:** Two details do the heavy lifting: name what happens when information is missing, and ban the wrapping, so the answer pastes straight into a spreadsheet, a form, or the next prompt in a chain.
 
 ## Exercise 3: Draw the privacy line on your own material
@@ -28,3 +29,5 @@ This is the lesson's own try it task, about fifteen minutes, spent on one real p
 Use the lesson's own recap questions, and answer out loud or in writing, in your own words. One: what does a reasoning request actually buy you, and what does it not? Two: your summary keeps inventing owners for tasks, which spec fixes that, and how? Three: a prompt fails and you rewrite everything at once, what did you lose? Finish with the explain back from the lesson: tell your AI, in your own words, why changing one variable at a time beats the frustrated rewrite, and ask what you left unclear.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 13, Build Your AI Tool Stack for Work or School, because prompting well in one chat becomes a system when each job in your week has its own tool.

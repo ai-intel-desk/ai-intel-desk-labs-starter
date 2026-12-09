@@ -24,3 +24,5 @@ Find one prompt you actually used this week. Scroll your chat history, it is in 
 Explain the five patterns to a friend who missed the lesson, in your own words, out loud or in writing. Cover these points as you go: what does a role set, why do most bad answers turn out to be missing context failures, and what is the one habit underneath all five patterns? Finish with the index card version: role, context and example, constraints, iterate.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 12, Prompting Like a Pro, Part Two: Make It Show Its Work, because a good brief deserves an answer you can inspect, not just admire.

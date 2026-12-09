@@ -56,3 +56,5 @@ Explain diligence out loud or in writing, as if to a friend who missed the lesso
 Then do the lesson's explain back step: tell your AI what diligence means, using your checked piece as the example, and ask it to quiz you with one question. If you can teach it, you own it.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 21, Description: Say What You Mean, So That's What You Get, because most failed checks trace back to a vague ask, and description fixes the ask.

@@ -38,3 +38,5 @@ Before your next real AI session, run the lesson's 60 second sort over this job:
 Explain this lesson to a friend who missed it, out loud or in writing, using the lesson's own recap questions. What are the three piles, and what belongs in each? Why do we hand over tasks and never responsibilities? And what are the four lines of a handoff brief?
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 20, Diligence: Check AI's Work Before Your Name Goes On It, because what you hand over still comes back with your name on it.

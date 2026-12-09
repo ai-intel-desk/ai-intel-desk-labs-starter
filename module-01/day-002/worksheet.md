@@ -23,3 +23,5 @@ This is the lesson's own try it task, and it takes about ten minutes. First, wri
 Explain the lesson out loud or in writing, as if to a friend who missed it. Use the lesson's own recap as your guide: Artificial intelligence is software that learns patterns from examples and uses them to predict. AI is the big umbrella, machine learning is the method, and the model is the trained thing you actually use. And say the safety rule that runs through the whole course, in your own words: fluent and confident does not mean correct.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 3, How ChatGPT & Friends Really Work, because once you know what AI is, the next question is how a chatbot actually produces an answer.

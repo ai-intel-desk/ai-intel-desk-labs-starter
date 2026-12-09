@@ -50,3 +50,5 @@ Keep your notes. You will use this same instinct again and again in this course:
 Explain this out loud or in writing, as if to a friend who missed the lesson. Cover the lesson's three recap ideas: what ordinary programming is and why hand written rules break, how machine learning flips that around with examples and small corrections, and why the examples a system learns from matter more than almost anything else. Two or three sentences per idea is plenty.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 7, The 3 Kinds of Machine Learning, because learning from examples comes in three kinds, told apart by the feedback each one gets.

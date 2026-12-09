@@ -55,3 +55,5 @@ Explain description out loud or in writing, as if to a friend who missed the les
 Then do the lesson's explain back step: tell your AI, in your own words, what description is and why it works, then ask what you left unclear. If you can teach it, the skill is yours.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 22, Discernment: Judge What AI Hands Back: Trust, Fix, or Redo, because a correct answer can still be the wrong answer, and judgment is the last fluency skill.

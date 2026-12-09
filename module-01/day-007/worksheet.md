@@ -51,3 +51,5 @@ For each one, write a single sentence naming the feedback it learned from. Three
 Explain this out loud or in writing, as if to a friend who missed the lesson. Use the lesson's recap: what feedback does each family learn from, what does each one learn to do, and what is the one question that classifies them all? Keep it to one short paragraph per family at most.
 
 *Worked answers live in solutions.md in this same folder. Use the hints first. Peek at one answer at a time, then close it and finish in your own words.*
+
+**Next:** Day 8, Neural Networks, Explained With Pictures in Words, because the systems doing that learning are built from one small unit, repeated and layered.
